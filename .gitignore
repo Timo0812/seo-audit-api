@@ -1,0 +1,10 @@
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+.idea/
+*.iml
+out/
+.DS_Store
+
+# Frontend brandé DigiGlâne : reste local / déployé sur Infomaniak, pas sur GitHub.
+src/main/resources/static/
