@@ -1,3 +1,8 @@
 spring:
   application:
     name: seo-audit-api
+
+audit:
+  security:
+    username: ${AUDIT_USERNAME:admin}
+    password: ${AUDIT_PASSWORD:changeme}
